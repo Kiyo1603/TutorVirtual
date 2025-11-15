@@ -1,0 +1,34 @@
+1. La Independencia de México (1810–1821)
+La Independencia de México comenzó el 16 de septiembre de 1810 con el famoso Grito de Dolores, proclamado por Miguel Hidalgo y Costilla.
+Entre sus principales causas se encontraban las desigualdades sociales, el monopolio económico español y la influencia de las ideas ilustradas provenientes de Europa.
+El movimiento fue impulsado por líderes como José María Morelos, Ignacio Allende, Juan Aldama y Josefa Ortiz de Domínguez, quienes lucharon por liberar al país del dominio español.
+Tras once años de guerra, la independencia se consumó el 27 de septiembre de 1821 con la entrada triunfal del Ejército Trigarante encabezado por Agustín de Iturbide y Vicente Guerrero.
+Este hecho marcó el fin del dominio colonial y el inicio de la construcción de una nación libre.
+
+2. La Guerra de Reforma (1857–1861)
+La Guerra de Reforma fue un conflicto civil que enfrentó a liberales y conservadores por el control político y religioso de México.
+Las causas principales fueron la promulgación de la Constitución de 1857, que estableció la separación entre Iglesia y Estado, y las Leyes de Reforma impulsadas por Benito Juárez.
+Los liberales buscaban un gobierno laico y republicano, mientras los conservadores defendían los privilegios del clero y el ejército.
+El conflicto terminó con la victoria de los liberales en 1861, consolidando las bases del Estado laico mexicano.
+Este periodo fortaleció el principio de la soberanía nacional y sentó las bases para las futuras transformaciones políticas y sociales del país.
+
+3. La Intervención Francesa y el Segundo Imperio (1862–1867)
+Después de la Guerra de Reforma, México enfrentó una crisis económica que llevó al presidente Juárez a suspender el pago de la deuda externa.
+Esta decisión provocó la intervención militar de Francia, España y Gran Bretaña, aunque solo Francia continuó con la invasión.
+El 5 de mayo de 1862, las tropas mexicanas al mando del general Ignacio Zaragoza vencieron al ejército francés en la Batalla de Puebla, hecho que se convirtió en símbolo de resistencia nacional.
+Sin embargo, un año después, los franceses impusieron en el trono a Maximiliano de Habsburgo, dando origen al Segundo Imperio Mexicano.
+Finalmente, en 1867, las fuerzas republicanas retomaron el poder y Benito Juárez restauró la República, reafirmando la independencia y soberanía de México.
+
+4. El Porfiriato (1876–1911)
+El Porfiriato fue el largo periodo de gobierno de Porfirio Díaz, caracterizado por la modernización económica, la expansión del ferrocarril y la inversión extranjera.
+Aunque hubo crecimiento económico, también se intensificaron las desigualdades sociales y la represión política.
+El lema “Orden y Progreso” reflejaba la prioridad del desarrollo sobre la libertad.
+La falta de democracia y las injusticias hacia campesinos y obreros generaron un fuerte descontento social, que años después desembocaría en la Revolución Mexicana.
+
+5. La Revolución Mexicana (1910–1920)
+La Revolución Mexicana inició el 20 de noviembre de 1910, cuando Francisco I. Madero llamó al pueblo a levantarse en armas contra la dictadura de Porfirio Díaz.
+Este movimiento tuvo causas sociales, políticas y económicas, entre ellas la concentración de tierras, la explotación laboral y la falta de libertades democráticas.
+Durante la revolución surgieron líderes importantes como Emiliano Zapata, quien luchó por los derechos de los campesinos con el lema “Tierra y Libertad”, y Pancho Villa, quien representó a las clases populares del norte del país.
+El conflicto fue largo y complejo, con diversos enfrentamientos entre facciones revolucionarias, pero finalmente sentó las bases de la Constitución de 1917, que estableció derechos laborales, educación laica y justicia social.
+La Revolución Mexicana transformó profundamente la vida política y social de México, marcando el inicio de la era moderna del país.
+"""

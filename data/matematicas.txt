@@ -1,0 +1,8 @@
+El teorema de Pitágoras establece que a² + b² = c².
+Una ecuación cuadrática tiene la forma ax² + bx + c = 0.
+El número π (pi) es aproximadamente 3.14159.
+El álgebra estudia las estructuras y relaciones matemáticas.
+La derivada representa la tasa de cambio instantánea.
+Las fracciones representan partes de un todo.
+La geometría estudia las formas y sus propiedades.
+La probabilidad mide la posibilidad de que ocurra un evento.
